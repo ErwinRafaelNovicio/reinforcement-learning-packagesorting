@@ -21,7 +21,7 @@
 
 ---
 
-## TL;DR
+## Overview
 
 A PPO agent learns to control a **5 × 5 grid of motorized conveyor tiles** (an *Active Motor Surface*, AMS) so that randomly sized parcels arriving in bulk leave the surface as a **single-file stream with a safe longitudinal gap** between consecutive parcels.
 
